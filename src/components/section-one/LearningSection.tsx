@@ -24,7 +24,7 @@ const LearningSection: React.FC = () => {
             Learning Management System
           </h2>
 
-          <div className="bg-secondary p-6 rounded-lg text-sm leading-relaxed text-black">
+          <div className="bg-secondary p-6 rounded-lg text-sm leading-relaxed text-header-text">
             <p>
               TG Academy is a hub of knowledge and skill-building resources
               designed to empower tech talents on their learning journey. From

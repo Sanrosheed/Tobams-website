@@ -5,5 +5,7 @@
   --color-secondary: #5712441a;
   --color-light: #ddd0da;
   --color-custom-red: #ef4353;
+  --color-header-text: #151515;
+  --color-custom-text: #696969;
   --font-sans: var(--font-nunito)
 }
