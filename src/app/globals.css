@@ -2,6 +2,8 @@
 
 @theme {
   --color-primary: #571244;
+  --color-primary-darker: #2C0922;
+  --color-primary-lighter: #8F6182;
   --color-secondary: #5712441a;
   --color-light: #ddd0da;
   --color-custom-red: #ef4353;
@@ -9,3 +11,5 @@
   --color-custom-text: #696969;
   --font-sans: var(--font-nunito)
 }
+
+

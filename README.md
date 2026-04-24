@@ -1,38 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+## Overview
 
-## Getting Started
+This project is a single-page corporate website designed to showcase Tobams Group’s services, training programs, academy offerings, and strategic initiatives through a clean, accessible, and responsive user interface.
 
-First, run the development server:
+## Links
+
+Live Demo: https://tobams-website.vercel.app/  
+Figma Design: https://www.figma.com/design/wuqCLkK1feTgB6xxSRRwZu/Frontend-Intern-Assessment?node-id=0-1&p=f&t=qxnAKp4Ael8QtLYz-0
+
+## Features
+
+- Responsive navigation with mobile hamburger menu
+- Hero sections with overlays and call-to-action buttons
+- Training and development showcase sections
+- Learning management system section
+- Management development program section
+- Reusable, data-driven components
+- Optimized images using Next.js Image
+- Tailwind CSS v4 theming
+- Type-safe development with TypeScript
+
+## Tech Stack
+
+- Next.js (App Router)
+- TypeScript
+- Tailwind CSS v4
+- React
+- Next Font Optimization
+
+## Installation & Setup
+
+### 1. Clone the repository
+
+git clone https://github.com/Sanrosheed/Tobams-website
+cd tobams-website
+
+```bash
+npm install
+```
+
+or
+
+```bash
+yarn
+```
+
+---
+
+## Run Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Build for Production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Start production server:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+npm run start
+```
 
-## Deploy on Vercel
+## Tailwind Theme
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Custom theme tokens are configured using Tailwind v4 CSS-first configuration:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```css
+@theme {
+  --color-primary: #571244;
+  --color-primary-darker: #2c0922;
+  --color-primary-lighter: #8f6182;
+  --color-secondary: #5712441a;
+  --color-light: #ddd0da;
+  --color-custom-red: #ef4353;
+  --color-header-text: #151515;
+  --color-custom-text: #696969;
+}
+```
 
+Example usage:
 
+```tsx
+className = "bg-primary text-white";
+```
+
+---
+
+## Fonts
+
+This project uses Google Fonts via Next.js font optimization.
+Current primary font:
+
+- Nunito Sans
+
+Configured in:
+
+```tsx
+app / layout.tsx;
+```
+
+---
+
+## Responsive Design
+
+The website is built mobile-first and optimized for:
+
+- Mobile
+- Tablet
+- Desktop
+
+## Future Improvements
+
+Potential enhancements:
+
+- CMS integration
+- Blog/resources section
+- Animation with Framer Motion
+- Form integrations
+- SEO enhancements
+- Dark mode support

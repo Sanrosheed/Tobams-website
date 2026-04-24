@@ -51,7 +51,6 @@ const LearningSection: React.FC = () => {
             </ul>
           </div>
 
-          {/* Button */}
           <div className="mt-6">
             <Link
               href="#"
