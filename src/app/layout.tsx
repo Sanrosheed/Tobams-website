@@ -12,6 +12,9 @@ const nunito = Nunito_Sans({
 export const metadata: Metadata = {
   title: "Tobams Group Website",
   description: "A landing page website for Tobams group",
+  icons: {
+    icon: "/tobams-logo.png",
+  },
 };
 
 export default function RootLayout({
